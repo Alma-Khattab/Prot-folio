@@ -1,0 +1,25 @@
+.border-l-dotted {
+    position: relative;
+    border-left-style: dashed;
+    border-left-width: 4px;
+    border-left-color: black;
+    height: 278px;
+    
+}
+img-start, .img-center {
+    position: absolute;
+    left: -25px; /* تحريك الصورة باتجاه الشريط (الخط) */
+    width: 40px;
+    height: auto;
+    }
+    .img-start {
+  bottom: 10px; /* قاعدة على الدش */
+  top: auto; /* نلغي top */
+}
+
+/* الصورة img-center قاعدة على الدش بنص المسافة */
+.img-center {
+  bottom: 50%; /* قاعدة على منتصف الخط */
+top: auto;
+  transform: translateY(50%); /* نعكس الtranslateY لتناسب bottom */
+}

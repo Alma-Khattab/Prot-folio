@@ -1,0 +1,282 @@
+
+.dev{
+     width: 100%; /* بدلاً من 587px أو 300px */
+    max-width: 587px;
+    height: 11px;
+    background-color: rgb(188, 184, 184);
+    border-radius: 6px;
+    position: relative;
+    
+
+.devUp{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(12, 150, 226, 1);
+    width: 535px;
+    height: 11px;
+    border-radius: 6px;
+
+    .circle{
+    width: 25px ;
+    height: 25px;
+    border-radius: 100px;
+    border: 3px solid rgba(12, 150, 226, 1);
+    background-color: rgba(237, 236, 236, 1);
+    position: absolute;
+    top: 50%; /* لجعل الدائرة عمودياً في وسط الشريط */
+    left: 535px; /* بداية الدائرة في نهاية الشريط الأزرق */
+    transform: translate(-50%, -50%); /* لتحريك الدائرة بحيث مركزها في المكان المطلوب */
+    img{
+        position: absolute;
+    bottom: 100%; /* تجعل الصورة فوق الدائرة مباشرة */
+    left: 50%; 
+    transform: translateX(-50%);
+    width: 50px; /* ممكن حجم مناسب للصورة */
+    height: 27px;
+    }
+}
+}
+}
+@media screen and (max-width:992px) {
+    .num1{
+        padding-bottom: 18px;
+       box-sizing: border-box;
+  width: 100%;
+  max-width: 350px;
+    .dev {
+        width:300px; /* اجعل الشريط بأكمله يأخذ عرض الشاشة */
+        height: 8px; /* تقليل ارتفاع الشريط */
+        position: relative;
+    }
+
+    .devUp {
+        width:250px; /* تعديل العرض ليكون متناسبًا مع الشريط */
+        height: 8px; /* تقليل ارتفاع الشريط الأزرق */
+        position: absolute;
+    }
+
+    .circle {
+        width: 20px; /* تقليل حجم الدائرة */
+    height: 20px;
+    border-width: 2px; /* تقليل سمك الحدود */
+    position: absolute;
+    top: 50%;
+    left: 250px; /* عند نهاية الشريط الأزرق */
+    transform: translate(-50%, -50%);/* تعديل موقع الدائرة */
+    }
+
+    .circle img {
+    position: absolute;
+    bottom: 100%; /* فوق الدائرة */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px; /* تقليل حجم الصورة */
+    height: auto; 
+    }
+}
+}
+
+
+.dev{
+     width: 100%; /* بدلاً من 587px أو 300px */
+    max-width: 587px;
+    height: 11px;
+    background-color: rgb(188, 184, 184);
+    border-radius: 6px;
+    position: relative;
+
+.devUp2{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(12, 150, 226, 1);
+    width: 512px;
+    height: 11px;
+    border-radius: 6px;
+
+    .circle2{
+    width: 25px ;
+    height: 25px;
+    border-radius: 100px;
+    border: 3px solid rgba(12, 150, 226, 1);
+    background-color: rgba(237, 236, 236, 1);
+    position: absolute;
+    top: 50%; /* لجعل الدائرة عمودياً في وسط الشريط */
+    left: 512px; /* بداية الدائرة في نهاية الشريط الأزرق */
+    transform: translate(-50%, -50%); /* لتحريك الدائرة بحيث مركزها في المكان المطلوب */
+    img{
+        position: absolute;
+    bottom: 100%; /* تجعل الصورة فوق الدائرة مباشرة */
+    left: 50%; 
+    transform: translateX(-50%);
+    width: 50px; /* ممكن حجم مناسب للصورة */
+    height: 27px;
+    }
+}
+}
+}
+@media screen and (max-width:992px) {
+    .num2{
+       box-sizing: border-box;
+  width: 100%;
+  max-width: 350px;
+    .dev {
+        width:300px; /* اجعل الشريط بأكمله يأخذ عرض الشاشة */
+        height: 8px; /* تقليل ارتفاع الشريط */
+    }
+
+    .devUp2 {
+        width:200px; /* تعديل العرض ليكون متناسبًا مع الشريط */
+        height: 8px; /* تقليل ارتفاع الشريط الأزرق */
+    }
+
+    .circle2 {
+        width: 20px; /* تقليل حجم الدائرة */
+        height: 20px;
+        border-width: 2px; /* تقليل سمك الحدود */
+        left: calc(100% - 20px); /* تعديل موقع الدائرة */
+    }
+
+    .circle img {
+        width: 40px; /* تقليل حجم الصورة */
+        height: auto; /* الحفاظ على نسبة العرض إلى الارتفاع */
+    }
+}
+
+}
+
+.dev{
+    width: 100%; /* بدلاً من 587px أو 300px */
+    max-width: 587px;
+    height: 11px;
+    background-color: rgb(188, 184, 184);
+    border-radius: 6px;
+    position: relative;
+
+.devUp3{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(12, 150, 226, 1);
+    width: 562px;
+    height: 11px;
+    border-radius: 6px;
+
+    .circle3{
+    width: 25px ;
+    height: 25px;
+    border-radius: 100px;
+    border: 3px solid rgba(12, 150, 226, 1);
+    background-color: rgba(237, 236, 236, 1);
+    position: absolute;
+    top: 50%; /* لجعل الدائرة عمودياً في وسط الشريط */
+    left: 562px; /* بداية الدائرة في نهاية الشريط الأزرق */
+    transform: translate(-50%, -50%); /* لتحريك الدائرة بحيث مركزها في المكان المطلوب */
+    img{
+        position: absolute;
+    bottom: 100%; /* تجعل الصورة فوق الدائرة مباشرة */
+    left: 50%; 
+    transform: translateX(-50%);
+    width: 50px; /* ممكن حجم مناسب للصورة */
+    height: 27px;
+    }
+}
+}
+}
+
+@media screen and (max-width:992px) {
+    .num3{
+       box-sizing: border-box;
+  width: 100%;
+  max-width: 350px;
+    .dev {
+        width:300px; /* اجعل الشريط بأكمله يأخذ عرض الشاشة */
+        height: 8px; /* تقليل ارتفاع الشريط */
+    }
+
+    .devUp3 {
+        width:200px; /* تعديل العرض ليكون متناسبًا مع الشريط */
+        height: 8px; /* تقليل ارتفاع الشريط الأزرق */
+    }
+
+    .circle3 {
+        width: 20px; /* تقليل حجم الدائرة */
+        height: 20px;
+        border-width: 2px; /* تقليل سمك الحدود */
+        left: calc(100% - 20px); /* تعديل موقع الدائرة */
+    }
+
+    .circle img {
+        width: 40px; /* تقليل حجم الصورة */
+        height: auto; /* الحفاظ على نسبة العرض إلى الارتفاع */
+    }
+}
+}
+
+.dev{
+     width: 100%; /* بدلاً من 587px أو 300px */
+    max-width: 587px;
+    height: 11px;
+    background-color: rgb(188, 184, 184);
+    border-radius: 6px;
+    position: relative;
+
+.devUp4{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(12, 150, 226, 1);
+    width: 535px;
+    height: 11px;
+    border-radius: 6px;
+
+    .circle4{
+    width: 25px ;
+    height: 25px;
+    border-radius: 100px;
+    border: 3px solid rgba(12, 150, 226, 1);
+    background-color: rgba(237, 236, 236, 1);
+    position: absolute;
+    top: 50%; /* لجعل الدائرة عمودياً في وسط الشريط */
+    left: 535px; /* بداية الدائرة في نهاية الشريط الأزرق */
+    transform: translate(-50%, -50%); /* لتحريك الدائرة بحيث مركزها في المكان المطلوب */
+    img{
+        position: absolute;
+    bottom: 100%; /* تجعل الصورة فوق الدائرة مباشرة */
+    left: 50%; 
+    transform: translateX(-50%);
+    width: 50px; /* ممكن حجم مناسب للصورة */
+    height: 27px;
+    }
+}
+}
+}
+@media screen and (max-width:992px) {
+    .num4{
+       box-sizing: border-box;
+  width: 100%;
+  max-width: 350px;
+    .dev {
+        width:300px; /* اجعل الشريط بأكمله يأخذ عرض الشاشة */
+        height: 8px; /* تقليل ارتفاع الشريط */
+    }
+
+    .devUp4 {
+        width:200px; /* تعديل العرض ليكون متناسبًا مع الشريط */
+        height: 8px; /* تقليل ارتفاع الشريط الأزرق */
+    }
+
+    .circle4 {
+        width: 20px; /* تقليل حجم الدائرة */
+        height: 20px;
+        border-width: 2px; /* تقليل سمك الحدود */
+        left: calc(100% - 20px); /* تعديل موقع الدائرة */
+    }
+
+    .circle img {
+        width: 40px; /* تقليل حجم الصورة */
+        height: auto; /* الحفاظ على نسبة العرض إلى الارتفاع */
+    }
+}
+}

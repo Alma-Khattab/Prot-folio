@@ -1,0 +1,23 @@
+.color{
+    width: 502px;
+    height: 377px;
+    background: radial-gradient(circle, 
+        rgb(207, 245, 238) 0%,  
+        rgba(255, 255, 255, 1) 100% 
+        
+    );
+    opacity: 0.7; 
+    filter: blur(10px);
+    top: 150px;
+
+}
+
+.dashed{
+    border-bottom-style: dashed;
+    border-bottom-width: 3px;
+    border-bottom-color: rgb(107, 106, 106);
+    width: 100%;
+    margin-top: 200px;
+    margin-left: 0;
+    margin-right: 0;
+}
